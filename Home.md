@@ -1,4 +1,3 @@
-The Wiki for GDevelop is located here:  
-http://wiki.compilgames.net
+![GDevelop logo - open source HTML5 game creator](https://raw.githubusercontent.com/4ian/GDevelop/master/Core/docs/images/gdlogo.png)
 
-It contains information that will help new users learn how to use the program.
+# [Click here to go the GDevelop wiki (documentation and tutorials)](http://wiki.compilgames.net/doku.php/gdevelop5/start)
